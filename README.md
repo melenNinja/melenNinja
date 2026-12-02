@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on **modern web apps** <br>🤝 I’m looking for help with **optimizing web performance and UI design**  <br>🌱 I’m currently learning **advanced C#, modern JavaScript frameworks, and API integrations**  <br>💬 Ask me about **C#, JS, PHP, HTML & CSS **  <br>⚡ Fun fact: **I debug with print statements... and it still works 😅**  
+🔭 I’m currently working on **modern web apps** <br>🤝 I’m looking for help with **optimizing web performance and UI design**  <br>🌱 I’m currently learning **advanced C#, modern JavaScript frameworks, and API integrations**  <br>💬 Ask me about **C#, JS, PHP, HTML & CSS**  <br>⚡ Fun fact: **I debug with print statements... and it still works 😅**  
 
 
 ## 🌐 Socials:
